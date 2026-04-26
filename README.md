@@ -211,10 +211,3 @@ The TO-DO-LIST system allows efficient task management and reminder functionalit
 * Add task priority levels
 * Add time-based deadlines
 * Implement email notifications
-
----
-
-## References
-
-* https://www.markdownguide.org/basic-syntax/
-* https://docs.python.org/
